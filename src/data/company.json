@@ -1,0 +1,19 @@
+{
+  "stats": [
+    { "value": "24", "label": "Years in Operation" },
+    { "value": "$40M", "label": "Bonding Capacity" },
+    { "value": "3.1M SF", "label": "Delivered Since Founding" },
+    { "value": "0.68", "label": "Current EMR Rating" }
+  ],
+  "certifications": [
+    "OSHA VPP Star Site",
+    "LEED Accredited Professionals on Staff",
+    "ISO 9001 Certified",
+    "Associated General Contractors Member"
+  ],
+  "offices": [
+    { "city": "Furlong, PA", "role": "Headquarters" },
+    { "city": "Blackwood, OH", "role": "Regional Office" },
+    { "city": "Thistledown, TX", "role": "Regional Office" }
+  ]
+}

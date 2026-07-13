@@ -1,0 +1,26 @@
+[
+  {
+    "id": "r-marrow",
+    "name": "Constance Marrow",
+    "title": "Chief Executive Officer",
+    "bio": "Founded Marrow & Voss in 2001 after a decade in structural engineering. Sets the firm's capital strategy and holds final signature authority on every bonded contract."
+  },
+  {
+    "id": "e-voss",
+    "name": "Desmond Voss",
+    "title": "Chief Operating Officer",
+    "bio": "Oversees field operations across all active sites. Twenty-six years in self-perform concrete and structural steel before co-founding the firm."
+  },
+  {
+    "id": "n-okafor",
+    "name": "Nadia Okafor",
+    "title": "SVP, Pre-Construction",
+    "bio": "Leads estimating, value-engineering, and constructability review from initial schematic design through guaranteed maximum price."
+  },
+  {
+    "id": "t-reyes",
+    "name": "Thomas Reyes",
+    "title": "VP, Safety & Compliance",
+    "bio": "Manages the firm's OSHA compliance program and EMR rating. Reports safety metrics directly to the executive committee monthly."
+  }
+]

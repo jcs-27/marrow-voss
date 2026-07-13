@@ -1,0 +1,26 @@
+[
+  {
+    "id": "design-build",
+    "name": "Design-Build",
+    "summary": "A single point of accountability from concept through occupancy, aligning design intent with cost and schedule from day one.",
+    "detail": "Our design-build teams integrate architects, engineers, and self-perform trades under one contract, so decisions are priced and sequenced in real time rather than discovered after bid. Clients get one line of communication and one party accountable for the outcome."
+  },
+  {
+    "id": "general-contracting",
+    "name": "General Contracting",
+    "summary": "Traditional design-bid-build delivery for owners who need competitive pricing against a completed design.",
+    "detail": "We self-perform core scopes — concrete, carpentry, and site logistics — and hold subcontractors to the same standard, giving owners cost certainty and a single site leadership team responsible for schedule and quality."
+  },
+  {
+    "id": "pre-construction",
+    "name": "Pre-Construction Services",
+    "summary": "Budgeting, constructability review, and logistics planning that begins while the design is still being drawn.",
+    "detail": "Early estimating, value-engineering, and phasing plans reduce the surprises that erode a schedule after ground is broken. Our pre-construction leads sit in design meetings from the earliest schematic phase."
+  },
+  {
+    "id": "construction-management",
+    "name": "Construction Management",
+    "summary": "Owner's-representative oversight for complex, multi-phase, or occupied-facility projects.",
+    "detail": "For institutional owners managing capital programs across multiple sites, we provide the scheduling discipline, reporting cadence, and field oversight that a lean internal facilities team can't staff alone."
+  }
+]

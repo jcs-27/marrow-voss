@@ -1,0 +1,205 @@
+.site {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- Nav ---------- */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(234, 231, 223, 0.88);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s var(--ease), padding 0.3s var(--ease);
+}
+.nav--scrolled {
+  border-color: var(--fieldstone-dim);
+}
+.nav__row {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  padding: 1.4rem var(--gutter);
+  transition: padding 0.3s var(--ease);
+}
+.nav--scrolled .nav__row {
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+.nav__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7em;
+  color: var(--ink);
+  flex-shrink: 0;
+}
+.nav__logo .benchmark {
+  color: var(--brass);
+}
+.nav__wordmark {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  font-weight: 600;
+}
+.nav__amp {
+  color: var(--brass);
+  font-style: italic;
+}
+.nav__links {
+  display: flex;
+  gap: 2.1rem;
+  margin-left: auto;
+}
+.nav__link {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--steel);
+  padding: 0.3em 0;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+.nav__link:hover,
+.nav__link--active {
+  color: var(--ink);
+  border-color: var(--brass);
+}
+.nav__cta {
+  padding: 0.75em 1.3em;
+  font-size: 0.72rem;
+}
+.nav__burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  padding: 6px;
+}
+.nav__burger span {
+  width: 22px;
+  height: 1.5px;
+  background: var(--ink);
+}
+.nav__mobile {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .nav__links,
+  .nav__cta {
+    display: none;
+  }
+  .nav__burger {
+    display: flex;
+    margin-left: auto;
+  }
+  .nav__mobile {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    padding: 0.5rem var(--gutter) 1.5rem;
+    border-top: 1px solid var(--fieldstone-dim);
+  }
+  .nav__mobile-link {
+    padding: 0.9em 0;
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    border-bottom: 1px solid var(--fieldstone-dim);
+    color: var(--ink);
+  }
+  .nav__mobile-cta {
+    margin-top: 1.2rem;
+    justify-content: center;
+  }
+}
+
+/* ---------- Page transition ---------- */
+.site__main {
+  flex: 1;
+  overflow: hidden;
+}
+.route-transition {
+  animation: routeSettle 0.28s var(--ease) both;
+}
+.route-transition--out {
+  animation: routeLift 0.18s var(--ease) both;
+}
+@keyframes routeSettle {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes routeLift {
+  from { opacity: 1; transform: translateY(0); }
+  to { opacity: 0; transform: translateY(-8px); }
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  background: var(--ink);
+  color: var(--fieldstone);
+  margin-top: 6rem;
+}
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: 2.5rem;
+  padding-top: 4.5rem;
+  padding-bottom: 3rem;
+}
+.footer .nav__wordmark,
+.footer .nav__amp {
+  color: var(--fieldstone);
+}
+.footer .eyebrow {
+  color: var(--brass-dim);
+}
+.footer__tagline {
+  color: var(--steel-light);
+  font-size: 0.92rem;
+  margin-top: 1rem;
+}
+.footer__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: var(--steel-light);
+  font-size: 0.88rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6em;
+}
+.footer__list strong {
+  color: var(--fieldstone);
+  font-weight: 500;
+}
+.footer__list--mono {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+.footer__bottom {
+  border-top: 1px solid rgba(255,255,255,0.12);
+  padding: 1.4rem var(--gutter);
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--steel-light);
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 860px) {
+  .footer__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .footer__bottom {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}

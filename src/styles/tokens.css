@@ -1,0 +1,214 @@
+/* ==========================================================================
+   Marrow & Voss — Design Tokens
+   Palette: Ink (near-black navy-charcoal), Fieldstone (cool bone), Steel
+   (muted slate), Brass (restrained bronze accent), White.
+   Type: Source Serif 4 (display) / IBM Plex Sans (body, UI) / IBM Plex Mono
+   (data, labels, specs — evokes the spec sheet / survey stamp).
+   Signature: the "benchmark" mark — a surveyor's elevation datum glyph
+   (circle + cross-tick) used as a recurring structural device.
+   ========================================================================== */
+
+:root {
+  --ink: #12181f;
+  --ink-soft: #2a323c;
+  --fieldstone: #eae7df;
+  --fieldstone-dim: #dedad0;
+  --white: #ffffff;
+  --steel: #5b6570;
+  --steel-light: #8b929b;
+  --brass: #9c7a3c;
+  --brass-dim: #c9b183;
+  --signal: #7a2e2e;
+
+  --font-display: "Source Serif 4", Georgia, serif;
+  --font-body: "IBM Plex Sans", -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --container-max: 1240px;
+  --gutter: clamp(24px, 5vw, 72px);
+  --radius: 2px;
+
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--fieldstone);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1.15;
+  margin: 0 0 0.5em;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+p {
+  margin: 0 0 1em;
+  color: var(--ink-soft);
+  max-width: 62ch;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brass);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  margin-bottom: 1.1em;
+}
+
+/* The benchmark mark — signature device. Used before eyebrows, in dividers,
+   and as the loading/transition motif. A quiet nod to survey elevation
+   datums found on every construction drawing set. */
+.benchmark {
+  width: 11px;
+  height: 11px;
+  flex-shrink: 0;
+  position: relative;
+  display: inline-block;
+}
+.benchmark::before,
+.benchmark::after {
+  content: "";
+  position: absolute;
+  background: currentColor;
+}
+.benchmark::before {
+  /* circle */
+  inset: 0;
+  border: 1.4px solid currentColor;
+  border-radius: 50%;
+  background: transparent;
+}
+.benchmark::after {
+  /* cross tick */
+  left: 50%;
+  top: -3px;
+  width: 1.4px;
+  height: 4px;
+  transform: translateX(-50%);
+}
+
+hr.rule {
+  border: none;
+  border-top: 1px solid var(--fieldstone-dim);
+  margin: 0;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.95em 1.6em;
+  border: 1px solid var(--ink);
+  border-radius: var(--radius);
+  background: transparent;
+  transition: background 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+
+.btn-primary {
+  background: var(--ink);
+  color: var(--fieldstone);
+}
+.btn-primary:hover {
+  background: var(--brass);
+  border-color: var(--brass);
+  color: var(--ink);
+}
+
+.btn-ghost {
+  border-color: var(--steel-light);
+  color: var(--ink);
+}
+.btn-ghost:hover {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--fieldstone);
+}
+
+.btn-dark {
+  border-color: rgba(255,255,255,0.3);
+  color: var(--fieldstone);
+}
+.btn-dark:hover {
+  background: var(--brass);
+  border-color: var(--brass);
+  color: var(--ink);
+}
+
+/* ---------- Scroll reveal ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.reveal--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+::selection {
+  background: var(--brass-dim);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
+}

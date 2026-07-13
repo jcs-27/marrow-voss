@@ -1,0 +1,68 @@
+[
+  {
+    "id": "meridian-outpatient",
+    "name": "Meridian Outpatient Pavilion",
+    "sector": "Healthcare",
+    "location": "Furlong County, PA",
+    "sqft": "128,000 SF",
+    "timeline": "22 months",
+    "delivery": "Design-Build",
+    "outcome": "Delivered six weeks ahead of schedule to allow physician move-in before the fiscal year close.",
+    "summary": "A four-story ambulatory care pavilion built adjacent to an operating hospital campus, requiring continuous infection-control protocols and zero disruption to live patient services next door."
+  },
+  {
+    "id": "haverline-distribution",
+    "name": "Haverline Distribution Center",
+    "sector": "Industrial",
+    "location": "Blackwood, OH",
+    "sqft": "410,000 SF",
+    "timeline": "14 months",
+    "delivery": "General Contracting",
+    "outcome": "Achieved a 0.71 EMR safety record across 340,000 field labor hours with zero lost-time incidents.",
+    "summary": "A tilt-up concrete distribution facility with 40-foot clear heights and 68 dock positions, built on an accelerated schedule to meet a tenant's peak-season occupancy deadline."
+  },
+  {
+    "id": "wren-crossing-retail",
+    "name": "Wren Crossing Retail Commons",
+    "sector": "Retail",
+    "location": "Castor Township, NJ",
+    "sqft": "86,000 SF",
+    "timeline": "11 months",
+    "delivery": "Construction Management",
+    "outcome": "Coordinated seven concurrent tenant build-outs without a single anchor-tenant delay.",
+    "summary": "A multi-tenant retail commons phased around three anchor openings, managed as owner's representative across a compressed, overlapping construction sequence."
+  },
+  {
+    "id": "aldercreek-secondary",
+    "name": "Aldercreek Secondary School",
+    "sector": "Education",
+    "location": "Aldercreek, MI",
+    "sqft": "165,000 SF",
+    "timeline": "19 months",
+    "delivery": "Design-Build",
+    "outcome": "Phased construction around an occupied campus with no interruption to the academic calendar.",
+    "summary": "A replacement secondary school built in two phases on an active campus, including a new academic wing, gymnasium, and full site reconstruction completed around the school year."
+  },
+  {
+    "id": "granholt-civic-center",
+    "name": "Granholt Civic Center",
+    "sector": "Civic",
+    "location": "Granholt, IA",
+    "sqft": "72,000 SF",
+    "timeline": "16 months",
+    "delivery": "General Contracting",
+    "outcome": "Delivered as the first LEED Silver municipal building in the county.",
+    "summary": "A council chamber, public works annex, and community hall built to LEED Silver standard under a fixed municipal bond budget with no change-order overruns."
+  },
+  {
+    "id": "thistledown-office",
+    "name": "Thistledown Corporate Campus",
+    "sector": "Corporate",
+    "location": "Thistledown, TX",
+    "sqft": "212,000 SF",
+    "timeline": "20 months",
+    "delivery": "Pre-Construction & CM",
+    "outcome": "Value-engineered $3.4M from the original estimate without reducing program scope.",
+    "summary": "A three-building corporate campus with structured parking, delivered under a construction-manager-at-risk contract with GMP cost certainty locked at 60% design."
+  }
+]
