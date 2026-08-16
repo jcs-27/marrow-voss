@@ -7,7 +7,7 @@ import './pages.css'
 const MILESTONES = [
   { year: '2001', text: 'Founded in Furlong, PA as a self-perform concrete and structural firm.' },
   { year: '2009', text: 'Opened the Blackwood, OH regional office to serve industrial clients.' },
-  { year: '2016', text: 'Crossed $1M SF delivered; added design-build as a core service line.' },
+  { year: '2016', text: 'Crossed 1M SF delivered; added design-build as a core service line.' },
   { year: '2024', text: 'Opened Thistledown, TX office; bonding capacity reaches $40M aggregate.' },
 ]
 
